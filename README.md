@@ -242,7 +242,7 @@ else:
     print("Error: please enter a whole number.")
 """)
 
-# ---------------- RUN AND SAVE WITH GIT ----------------
+# RUN AND SAVE WITH GIT 
 run("git init")
 run('git config user.name "' + my_name + '"')
 run('git config user.email "' + my_email + '"')
@@ -260,7 +260,7 @@ print("Done. Test the two input programs yourself:")
 print("python week2/session4_departments.py")
 print("python week2/session4_course_info.py")
 
-# ---------------- PUSH ----------------
+# PUSH 
 url = input("Paste your GitHub repo URL (or press Enter to skip): ")
 if url != "":
     run("git branch -M main")
