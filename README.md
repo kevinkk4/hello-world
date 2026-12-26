@@ -3,9 +3,8 @@
   import subprocess
 import os
 
-# ---------- CHANGE THESE ----------
-my_name = "Your Name"
-my_email = "your_email@example.com"
+my_name = "KevinKK4"
+my_email = "12046646@sche.edu.au"
 folder = "ict105-week1"
 
 # Change False to True as you finish each task
