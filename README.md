@@ -1,62 +1,61 @@
-# hello-world
-"""ICT105 Weeks 1-3 code practice - solutions you can run.
+"""ICT105 Weeks 1-3 code practice***
+    WEEK 1
+    FOLDER CREATION
+ mkdir ict105-worksheets
+cd ict105-worksheets
+python -m venv my_env  
+CHECKING TOOLS
+python --version
+git --version
+SETTING MY GIT NAME AND EMAIL
+git config --global user.name "Kevinkk4"
+git config --global user.email "12046646@sche.edu.au"
+CREATING hello.py
+print("Hello, world!")
+CREATING PROGRESS.PY
+# ICT105 Week 1 progress tracker
+# Change False to True when you finish a task
 
-Exercises 1-7 run automatically. Exercise 8 (input loop) only runs
-if you uncomment the last line, so this file never waits for typing.
-"""
+checklist = {
+    "Command Line Interface identified": True,
+    "GitHub account created and verified": False,
+    "Git installed and name/email set": False,
+    "Python installed (added to PATH)": False,
+    "IDE installed (VS Code)": False,
+    "hello.py created and run": False,
+    "Git repo initialised and committed": False,
+}
 
-# 1. Variables, types and arithmetic
-price = 24
-quantity = 3
-total = price * quantity
-print(total, type(price), total > 50)
+done = 0
 
-# 2. Division operators
-a, b = 17, 5
-print(a / b, a // b, a % b, a ** 2)
+print("ICT105 - Week 1 Progress")
+print("------------------------")
 
-# 3. Lists - append, insert, pop
-teams = ["Eagles", "Sharks", "Bulls"]
-teams.append("Lions")
-teams.insert(0, "Tigers")
-print(teams.pop(), teams, len(teams))
-
-# 4. Lists - sort() vs sorted()
-scores = [42, 17, 89, 17, 63]
-print(sorted(scores), scores)
-scores.sort()
-print(scores, scores[-1])
-
-# 5. Loops over a list
-cities = ["Adelaide", "Perth", "Darwin"]
-for index, city in enumerate(cities, start=1):
-    print(f"{index}. {city}")
-
-# 6. Tuples
-point = (4, 9)
-x, y = point
-print(point[0], point[1], x + y)
-
-# 7. if-elif-else
-def grade(mark):
-    if mark >= 85:
-        return "HD"
-    elif mark >= 75:
-        return "D"
-    elif mark >= 65:
-        return "C"
-    elif mark >= 50:
-        return "P"
+for task in checklist:
+    if checklist[task]:
+        print("[x]", task)
+        done = done + 1
     else:
-        return "F"
+        print("[ ]", task)
 
-print(grade(82), grade(50), grade(49))
-assert (grade(85), grade(75), grade(65), grade(50), grade(49)) == ("HD", "D", "C", "P", "F")
+total = len(checklist)
+percent = done * 100 // total
 
-# 8. While loop with quit - uncomment to try it interactively
-# while True:
-#     number = int(input("Enter a number (0 to quit): "))
-#     if number == 0:
-#         break
-#     print(number, "is even" if number % 2 == 0 else "is odd")
-# print("Done")
+print()
+print(done, "of", total, "tasks done (" + str(percent) + "%)")
+
+if done == total:
+    print("All done! Ready for Week 2.")
+SAVING WITH GIT
+git init
+git add hello.py progress.py
+git commit -m "Week 1 - hello world and progress"
+PUSHING TO GITHUB
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/ict105-week1.git
+git push -u origin main
+UPDATING EACH WEEK
+git add .
+git commit -m "Updated progress"
+git push
+    
