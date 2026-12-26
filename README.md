@@ -7,19 +7,6 @@ my_name = "KevinKK4"
 my_email = "12046646@sche.edu.au"
 folder = "ict105-week1"
 
-# Change False to True as you finish each task
-checklist = {
-    "Command Line Interface identified": True,
-    "GitHub account created and verified": False,
-    "Git installed and name/email set": False,
-    "Python installed (added to PATH)": False,
-    "IDE installed (VS Code)": False,
-    "hello.py created and run": False,
-    "Git repo initialised and committed": False,
-}
-# ----------------------------------
-
-
 def run(command):
     print(">", command)
     result = subprocess.run(command, shell=True, capture_output=True, text=True)
